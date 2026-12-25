@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火影忍者手游_正版授权忍者格斗_木叶竞技对战玩法</title>
+<meta name="description" content="火影忍者手游正版授权忍者格斗竞技，收录木叶经典角色、忍术连招与实时对战模式，提供新手指引、阵容攻略与版本资讯，畅享指尖忍界。">
+<meta name="keywords" content="火影忍者手游,忍者格斗,木叶,忍术连招,正版授权">
+<link rel="canonical" href="https://www.huoying-renzhe.example/">
+<meta property="og:title" content="火影忍者手游_正版授权忍者格斗_木叶竞技对战玩法">
+<meta property="og:description" content="正版授权忍者格斗竞技手游，收录木叶经典角色与忍术连招，提供对战攻略与版本资讯。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "火影忍者手游",
+  "alternateName": "火影忍者手游官方站",
+  "url": "https://www.huoying-renzhe.example/",
+  "description": "正版授权忍者格斗竞技手游，收录木叶经典角色与忍术连招，提供对战攻略与版本资讯。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-24",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.huoying-renzhe.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --primary:#e2562b;
+  --primary-dark:#b83a15;
+  --accent:#1f8a8a;
+  --ink:#1d2430;
+  --ink-soft:#4c5765;
+  --line:#dfe4ea;
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(29,36,48,.08);
+  --shadow-hover:0 14px 34px rgba(29,36,48,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+
+/* 顶部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--primary);display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),#f6a13c);
+  box-shadow:0 0 0 4px rgba(226,86,43,.16);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;color:var(--ink);
+}
+.main-nav{display:flex;gap:.25rem;flex-wrap:wrap}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(226,86,43,.1);color:var(--primary-dark)}
+.main-nav a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.search-wrap{margin-left:auto;display:flex;gap:.4rem}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  font-size:.92rem;background:var(--card);color:var(--ink);min-width:150px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(226,86,43,.15)}
+.search-wrap button{
+  border:none;border-radius:999px;padding:.45rem 1rem;
+  background:var(--primary);color:#fff;font-size:.92rem;
+  transition:background .2s,transform .15s;
+}
+.search-wrap button:hover{background:var(--primary-dark)}
+.search-wrap button:active{transform:scale(.96)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#1f2a3a 0%,#2c3a4e 45%,#3d2a22 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 22%,rgba(246,161,60,.28),transparent 42%),
+    radial-gradient(circle at 12% 82%,rgba(31,138,138,.3),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  max-width:1180px;margin:0 auto;padding:clamp(3rem,7vw,6rem) 1.2rem;
+  display:grid;gap:2rem;grid-template-columns:1fr;
+}
+@media (min-width:900px){
+  .hero-inner{grid-template-columns:1.05fr .95fr;align-items:center}
+}
+.hero-badge{
+  display:inline-block;font-size:.82rem;letter-spacing:1px;
+  padding:.28rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+  margin-bottom:1rem;
+}
+.hero h1{
+  margin:0 0 1rem;font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.25;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffb066}
+.hero p{color:rgba(255,255,255,.86);max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:.7rem 1.5rem;border-radius:999px;font-weight:600;border:none;
+  transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(226,86,43,.35)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #ffb066;outline-offset:3px}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.88rem;color:rgba(255,255,255,.7)}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;font-weight:800}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual .float-tag{
+  position:absolute;left:-.6rem;bottom:1.2rem;
+  background:rgba(255,255,255,.94);color:var(--ink);
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;font-weight:600;
+  box-shadow:var(--shadow);
+}
+
+/* 通用 section */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,4.5rem) 1.2rem}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;font-weight:800;
+  position:relative;padding-left:.9rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.28em;bottom:.28em;width:.32rem;
+  border-radius:999px;background:linear-gradient(var(--primary),#f6a13c);
+}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* 角色卡片网格 */
+.grid-cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(226,86,43,.4)}
+.card-img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8edf2}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.75rem;font-weight:700;
+  padding:.22rem .6rem;border-radius:999px;color:#fff;
+  background:rgba(29,36,48,.72);backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;font-weight:700}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.card-meta .dots{margin-left:auto;display:flex;gap:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.liked{background:rgba(226,86,43,.12);border-color:var(--primary);color:var(--primary-dark)}
+.mini-btn.saved{background:rgba(31,138,138,.12);border-color:var(--accent);color:var(--accent)}
+.mini-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* 玩法 */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+@media (min-width:760px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1060px){.feature-grid{grid-template-columns:repeat(3,1fr)}}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.feature .icon{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(226,86,43,.16),rgba(31,138,138,.16));
+  font-size:1.2rem;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .45rem;font-size:1.08rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* 攻略 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(226,86,43,.28)}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.article-list{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:900px){.article-list{grid-template-columns:repeat(2,1fr)}}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:rgba(31,138,138,.4)}
+.article h3{margin:0 0 .4rem;font-size:1.05rem;line-height:1.45}
+.article .kicker{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--accent);
+  background:rgba(31,138,138,.1);border-radius:999px;padding:.16rem .6rem;margin-bottom:.55rem;
+}
+.article p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.article-more{margin-top:.8rem;display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* 版本资讯 */
+.news-wrap{
+  background:linear-gradient(135deg,#22303f,#2e3f52);
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);color:#fff;
+}
+.news-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.8rem;margin-bottom:1.2rem}
+.news-head h2{margin:0;font-size:clamp(1.35rem,2.5vw,1.85rem)}
+.news-head span{font-size:.85rem;color:rgba(255,255,255,.65)}
+.news-list{display:grid;gap:1rem;grid-template-columns:1fr}
+@media (min-width:820px){.news-list{grid-template-columns:repeat(3,1fr)}}
+.news-item{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:1.1rem;
+  transition:background .25s,transform .25s;
+}
+.news-item:hover{background:rgba(255,255,255,.13);transform:translateY(-4px)}
+.news-item time{font-size:.78rem;color:#ffb066;letter-spacing:.5px}
+.news-item h3{margin:.5rem 0 .4rem;font-size:1rem;line-height:1.5}
+.news-item p{margin:0;font-size:.88rem;color:rgba(255,255,255,.75)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:56rem}
+.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  display:flex;align-items:center;gap:.8rem;font-weight:600;font-size:1rem;color:var(--ink);
+}
+.faq-q::after{
+  content:"＋";margin-left:auto;color:var(--primary);font-weight:700;
+  transition:transform .25s;
+}
+.faq.open .faq-q::after{content:"－";transform:rotate(180deg)}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;
+}
+.faq.open .faq-a{max-height:20rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  max-width:1180px;margin:0 auto clamp(2.4rem,6vw,4rem);
+  padding:clamp(1.8rem,5vw,3rem) 1.4rem;
+  background:linear-gradient(120deg,var(--primary),#f08a44);
+  border-radius:22px;color:#fff;text-align:center;
+  box-shadow:0 20px 50px rgba(226,86,43,.3);
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.35rem,2.8vw,2rem)}
+.cta p{margin:0 auto 1.5rem;max-width:38rem;color:rgba(255,255,255,.92)}
+.cta-actions{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* 页脚 */
+footer{
+  background:#1a2330;color:rgba(255,255,255,.75);padding:2.4rem 1.2rem 1.4rem;
+}
+.footer-inner{
+  max-width:1180px;margin:0 auto;
+  display:grid;gap:1.6rem;grid-template-columns:1fr;
+}
+@media (min-width:760px){.footer-inner{grid-template-columns:1.4fr 1fr 1fr}}
+.footer-brand strong{color:#fff;font-size:1.05rem}
+.footer-brand p{margin:.5rem 0 0;font-size:.88rem;max-width:26rem;color:rgba(255,255,255,.6)}
+.footer-col h4{margin:0 0 .7rem;color:#fff;font-size:.95rem}
+.footer-col li{margin-bottom:.4rem;font-size:.88rem}
+.footer-col a:hover{color:#ffb066}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.2rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:rgba(255,255,255,.5);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Toast 与回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.5rem);
+  background:#1d2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:90;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(226,86,43,.4);
+  opacity:0;pointer-events:none;transform:translateY(1rem);
+  transition:opacity .28s,transform .28s,background .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--primary-dark)}
+
+/* 移动端 */
+@media (max-width:768px){
+  .header-inner{padding:.6rem 1rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .3rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .search-wrap{margin-left:0;width:100%;order:3}
+  .search-wrap input{flex:1;min-width:0}
+  .hero-stats{gap:1.1rem}
+  .float-tag{left:.4rem;bottom:.6rem;font-size:.76rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="火影忍者手游首页">火影忍者手游</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#characters">忍者名录</a>
+      <a href="#features">核心玩法</a>
+      <a href="#guides">阵容攻略</a>
+      <a href="#news">版本资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <form class="search-wrap" id="searchForm" role="search">
+      <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索忍者或攻略</label>
+      <input type="search" id="siteSearch" placeholder="搜索忍者 / 攻略关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">正版授权 · 忍者格斗竞技</span>
+        <h1 id="heroTitle">火影忍者手游，<em>指尖再战木叶</em></h1>
+        <p>以木叶忍村为舞台，还原忍术结印、体术连段与忍具配合的对战节奏。数十位登场忍者各有专属技能循环，实时匹配与忍道联赛层层递进，让每一次出手都保留原作的紧张感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guides">查看本期攻略</a>
+          <a class="btn btn-ghost" href="#characters">浏览忍者名录</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>60+</strong>可操控忍者</div>
+          <div><strong>12</strong>种对战模式</div>
+          <div><strong>2026.12</strong>当前赛季</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=80" alt="火影忍者手游对战场面与忍术特效展示" loading="lazy">
+        <span class="float-tag">忍道联赛 · 第 12 赛季进行中</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="characters" aria-labelledby="charTitle">
+    <div class="section-head">
+      <h2 id="charTitle">忍者名录：按流派选择你的出战阵容</h2>
+      <p>火影忍者手游中的忍者按体术突进、忍术爆发、辅助控制与远程消耗分类，不同流派在连招衔接与替身术时机上差异明显。点击下方卡片上的按钮可记录你偏好的出战忍者。</p>
+    </div>
+    <div class="grid-cards" id="charGrid">
+
+      <article class="card" data-keywords="体术 突进 木叶 近战">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=700&q=80" alt="体术突进型忍者在火影忍者手游中的近身连击演示" loading="lazy">
+          <span class="card-tag">体术突进</span>
+        </div>
+        <div class="card-body">
+          <h3>瞬身突进型</h3>
+          <p>起手速度快，依靠位移技能贴身后接续平A压制，善用替身术反打是其胜率关键。</p>
+          <div class="card-meta">
+            <span>上手难度 · 中</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="128" type="button" aria-label="点赞瞬身突进型">♥ 128</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏瞬身突进型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-keywords="忍术 爆发 爆发流 火遁">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="忍术爆发型角色释放火遁技能的火焰特效画面" loading="lazy">
+          <span class="card-tag">忍术爆发</span>
+        </div>
+        <div class="card-body">
+          <h3>忍术爆发型</h3>
+          <p>以大范围忍术为主手，需要铺垫查克拉节奏，一套爆发可在两秒内清空对手血条。</p>
+          <div class="card-meta">
+            <span>上手难度 · 偏高</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="96" type="button" aria-label="点赞忍术爆发型">♥ 96</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏忍术爆发型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-keywords="控制 辅助 封印 团队">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1502139214982-d0ad755818d8?auto=format&fit=crop&w=700&q=80" alt="辅助控制型忍者在木叶村场景中施放封印术的剪影" loading="lazy">
+          <span class="card-tag">辅助控制</span>
+        </div>
+        <div class="card-body">
+          <h3>辅助控制型</h3>
+          <p>控制链稳定，擅长打断对手连招窗口，为队友创造输出环境，团队战价值突出。</p>
+          <div class="card-meta">
+            <span>上手难度 · 低</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="74" type="button" aria-label="点赞辅助控制型">♥ 74</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏辅助控制型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-keywords="远程 消耗 忍具 风筝">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="远程消耗型忍者使用忍具投射物的战术示意" loading="lazy">
+          <span class="card-tag">远程消耗</span>
+        </div>
+        <div class="card-body">
+          <h3>远程消耗型</h3>
+          <p>以忍具和远程忍术风筝对手，讲究走位与距离控制，适合喜欢节奏掌控的玩家。</p>
+          <div class="card-meta">
+            <span>上手难度 · 中</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="63" type="button" aria-label="点赞远程消耗型">♥ 63</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏远程消耗型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-keywords="变形 幻术 反制 换位">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1494548162494-384bba4ab999?auto=format&fit=crop&w=700&q=80" alt="变形幻术型忍者在夜色中换位反制的画面" loading="lazy">
+          <span class="card-tag">变形幻术</span>
+        </div>
+        <div class="card-body">
+          <h3>变形幻术型</h3>
+          <p>利用幻术与变形技能打乱对手预判，反制能力强，操作观赏性高，适合进阶玩家钻研。</p>
+          <div class="card-meta">
+            <span>上手难度 · 高</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="58" type="button" aria-label="点赞变形幻术型">♥ 58</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏变形幻术型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-keywords="通灵 召唤 支援 团队">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?auto=format&fit=crop&w=700&q=80" alt="通灵召唤型忍者召唤忍兽协同作战的场景" loading="lazy">
+          <span class="card-tag">通灵召唤</span>
+        </div>
+        <div class="card-body">
+          <h3>通灵召唤型</h3>
+          <p>召唤忍兽协同作战，能同时承担控场与补伤，阵容适配面广，是组队玩法的常客。</p>
+          <div class="card-meta">
+            <span>上手难度 · 中</span>
+            <span class="dots">
+              <button class="mini-btn like-btn" data-count="87" type="button" aria-label="点赞通灵召唤型">♥ 87</button>
+              <button class="mini-btn save-btn" type="button" aria-label="收藏通灵召唤型">收藏</button>
+            </span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-labelledby="featTitle">
+    <div class="section-head">
+      <h2 id="featTitle">核心玩法：从结印到替身的完整战斗循环</h2>
+      <p>火影忍者手游的战斗不是简单的技能对拼，而是围绕查克拉管理、连招衔接与替身术时机展开的攻防博弈。以下五个模块构成对战的基本骨架。</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="icon" aria-hidden="true">◎</div>
+        <h3>结印与查克拉管理</h3>
+        <p>查克拉槽决定技能释放频率，过度连放会导致空槽被反打。合理保留一格查克拉用于替身术，是对战中最常见的细节差距。</p>
+      </div>
+      <div class="feature">
+        <div class="icon" aria-hidden="true">⟡</div>
+        <h3>连招衔接与取消窗口</h3>
+        <p>平A后的技能取消窗口决定连段上限，不同忍者的取消帧数并不相同，需要通过训练场逐帧熟悉。</p>
+      </div>
+      <div class="feature">
+        <div class="icon" aria-hidden="true">✦</div>
+        <h3>替身术的攻防取舍</h3>
+        <p>替身术既是脱困手段，也是反击起手。判断对手是否握有替身，往往比连招本身更影响胜负。</p>
+      </div>
+      <div class="feature">
+        <div class="icon" aria-hidden="true">◈</div>
+        <h3>忍具与远程压制</h3>
+        <p>手里剑、起爆符等忍具提供远程消耗与打断，适合在近身忍者之间争夺距离控制权。</p>
+      </div>
+      <div class="feature">
+        <div class="icon" aria-hidden="true">❖</div>
+        <h3>忍道联赛实时匹配</h3>
+        <p>按实力分段匹配，赛季结算发放专属称号与外观奖励，是高强度对战的集中舞台。</p>
+      </div>
+      <div class="feature">
+        <div class="icon" aria-hidden="true">⬡</div>
+        <h3>组队忍战玩法</h3>
+        <p>三人协作推进，控制链、爆发与辅助的职责分工明确，考验临场配合与走位沟通。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guides" aria-labelledby="guideTitle">
+    <div class="section-head">
+      <h2 id="guideTitle">阵容攻略：按你的打法挑一篇继续读</h2>
+      <p>攻略按流派与阶段分类，先用标签筛选出你关心的内容。移动端点击标签即可即时过滤，桌面端同样支持。</p>
+    </div>
+    <div class="filter-bar" id="filterBar" role="tablist" aria-label="攻略分类筛选">
+      <button class="chip active" data-filter="all" type="button">全部</button>
+      <button class="chip" data-filter="新手" type="button">新手入门</button>
+      <button class="chip" data-filter="连招" type="button">连招技巧</button>
+      <button class="chip" data-filter="阵容" type="button">阵容搭配</button>
+      <button class="chip" data-filter="对战" type="button">对战思路</button>
+    </div>
+    <div class="article-list" id="articleList">
+
+      <article class="article" data-tag="新手">
+        <span class="kicker">新手入门</span>
+        <h3>开局七天的查克拉要怎么花</h3>
+        <p>前七天资源有限，优先提升主力忍者的技能等级，再考虑外观与忍具。查克拉不要一次性梭哈在低星忍者身上，留出培养空间才能在忍道联赛中稳定上分。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>已读</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="连招">
+        <span class="kicker">连招技巧</span>
+        <h3>体术突进型的三段取消连招拆解</h3>
+        <p>核心在于第二段平A后的技能取消。起手位移贴身，平A两下后插入短蓄力技能赚取浮空，再以收招范围较大的忍术收尾，整体伤害比无脑连放高出约三成。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>推荐</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="阵容">
+        <span class="kicker">阵容搭配</span>
+        <h3>控制、爆发、辅助的三人组队模板</h3>
+        <p>组队忍战中最稳的组合是控制起手、爆发收割、辅助续命。辅助位要留技能打断对手的替身反打，爆发位则应该盯住被控制的集火目标，避免伤害溢出到残血单位。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>进阶</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="对战">
+        <span class="kicker">对战思路</span>
+        <h3>识破对手替身术的四个信号</h3>
+        <p>查克拉槽下降速度、走位突然后撤、连招中途的迟疑，都是对手准备替身的信号。观察到这些细节时，提前取消连招并准备反打，比打完一套更重要。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>热门</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="新手">
+        <span class="kicker">新手入门</span>
+        <h3>训练场练什么：三十分钟高效计划</h3>
+        <p>十分钟熟悉主力忍者的取消帧，十分钟练习对 AI 的替身反打，最后十分钟在娱乐模式实测。把训练拆成明确的小目标，比长时间乱打更容易形成肌肉记忆。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>已读</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="连招">
+        <span class="kicker">连招技巧</span>
+        <h3>忍术爆发型的蓄力节奏与收招选择</h3>
+        <p>爆发型忍者最怕空技能，建议先用远程忍具试探走位，确认对手替身术交出后再进入蓄力。收招优先选择硬直短的小技能，保留大范围忍术应对换位。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>推荐</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="阵容">
+        <span class="kicker">阵容搭配</span>
+        <h3>远程消耗型如何衔接近战队友</h3>
+        <p>远程位的价值在于拉开距离、压缩对手活动空间。搭档近战忍者时，先用忍具逼出对手替身，再让近战位进场收割，能让整套配合的效率提升明显。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>进阶</span>
+        </div>
+      </article>
+
+      <article class="article" data-tag="对战">
+        <span class="kicker">对战思路</span>
+        <h3>劣势局的翻盘窗口在哪里</h3>
+        <p>残血阶段不要急于进攻，利用替身术与走位诱使对手交出关键技能，再以远程忍具打乱节奏。火影忍者手游对战中，耐心往往比操作更能决定翻盘概率。</p>
+        <div class="article-more">
+          <button class="mini-btn copy-btn" type="button">复制链接</button>
+          <span>热门</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="news-wrap">
+      <div class="news-head">
+        <h2 id="newsTitle">版本资讯与赛季动态</h2>
+        <span>更新于 2026 年 12 月</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>忍道联赛第十二赛季开启</h3>
+          <p>新赛季调整了替身术的取消判定窗口，整体对战节奏略有加快，体术突进型忍者迎来小幅增强。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-12">2026-12-12</time>
+          <h3>平衡性调整：远程消耗型技能冷却微调</h3>
+          <p>远程消耗型忍者的忍具投掷冷却延长零点三秒，换取更稳定的命中判定，强调走位而非无脑压制。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-05">2026-12-05</time>
+          <h3>年末忍战活动：木叶冬日庆典</h3>
+          <p>完成每日对战任务可兑换限定外观与忍具皮肤，组队忍战胜利可获得额外翻倍奖励。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guideWords" aria-labelledby="guideWordsTitle">
+    <div class="section-head">
+      <h2 id="guideWordsTitle">关于火影忍者手游的几句实话</h2>
+      <p>这款游戏最容易劝退新人的地方，不是操作门槛，而是信息差。忍者的技能判定、取消帧与替身反打时机，官方不会明说，全靠实战积累。与其抱怨输得莫名其妙，不如把每局失败拆成几个可复盘的判断失误：是查克拉分配失衡，还是替身术交得太早，亦或是连招中途没读懂对手的后撤信号。</p>
+      <p>另一个常被忽略的点是阵容的心态管理。火影忍者手游的匹配机制会持续把同分段玩家放在一起，这意味着短期的连败往往来自状态波动，而不是角色强弱。建议固定一两个主练忍者，把连招练习成条件反射，再逐步扩展到第二、第三阵容，这样在忍道联赛的对局中才不会手忙脚乱。</p>
+      <p>当然，对战不是这款游戏的全部。收集忍者、重看剧情演出、与熟悉的朋友组队忍战，同样是火影忍者手游被长期玩下去的理由。找准自己在忍界里的位置，比追求一时的高分更能让你玩得舒服。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">常见问题</h2>
+      <p>整理玩家最常问的几个问题，点击展开查看解答。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">新手应该先练哪个流派的忍者？</button>
+        <div class="faq-a"><p>建议从辅助控制型或远程消耗型入手。这两类忍者容错率更高，失误时更容易用走位弥补，熟悉整体对战节奏之后再转练体术突进与忍术爆发。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">替身术什么时候交最合适？</button>
+        <div class="faq-a"><p>通常要等到对手交出关键起手技能、且自己处于无法自然脱困的连招中段时再交。过早交出替身术，等于把反击窗口直接让给对手。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">忍道联赛上分有哪些实用建议？</button>
+        <div class="faq-a"><p>固定主练阵容，减少更换角色的次数；每日对局控制在能保持专注的时长；连败两局后先复盘再继续，避免带着情绪进入下一局。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">版本平衡调整会频繁影响玩法吗？</button>
+        <div class="faq-a"><p>调整多以冷却、判定范围为主，幅度相对克制。真正影响胜负的仍然是查克拉分配、连招取消与替身时机这些基本功。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<section class="cta" aria-labelledby="ctaTitle">
+  <h2 id="ctaTitle">现在进入木叶，开始你的忍道</h2>
+  <p>选择一位顺手的忍者，从训练场的一次取消连招开始，把每一个动作练到不用思考。忍道联赛的每一场对局，都在等你写下新的战绩。</p>
+  <div class="cta-actions">
+    <a class="btn btn-primary" href="#characters" style="background:#fff;color:var(--primary-dark)">挑选出战忍者</a>
+    <a class="btn btn-ghost" href="#top">回到页面顶部</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>火影忍者手游</strong>
+      <p>正版授权忍者格斗竞技，收录木叶经典角色与忍术连招，提供对战攻略、阵容搭配与版本资讯，让每位玩家在指尖找到属于自己的忍道。</p>
+    </div>
+    <div class="footer-col">
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#characters">忍者名录</a></li>
+        <li><a href="#features">核心玩法</a></li>
+        <li><a href="#guides">阵容攻略</a></li>
+        <li><a href="#news">版本资讯</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>玩家支持</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#top">返回首页</a></li>
+        <li><a href="#guideWords">玩法实评</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 火影忍者手游 版权所有</span>
+    <span>页面内容仅供玩法交流参考</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        btn.dataset.count = base + 1;
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('已为这个流派点赞');
+      }else{
+        btn.dataset.count = base;
+        btn.textContent = '♥ ' + base;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入出战心愿单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#guides';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          btn.textContent = '已复制';
+          showToast('攻略链接已复制到剪贴板');
+          setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制');
+      }
+    });
+  });
+
+  /* 攻略筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var articles = document.querySelectorAll('#articleList .article');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      articles.forEach(function(a){
+        var hit = (f === 'all' || a.dataset.tag === f);
+        a.style.display = hit ? '' : 'none';
+        if(hit) visible++;
+      });
+      var tip = document.getElementById('emptyTip');
+      if(visible === 0){
+        if(!tip){
+          tip = document.createElement('div');
+          tip.id = 'emptyTip';
+          tip.className = 'empty-tip';
+          tip.textContent = '该分类下暂无攻略，试试其他标签。';
+          document.getElementById('articleList').appendChild(tip);
+        }
+      }else if(tip){
+        tip.remove();
+      }
+    });
+  });
+
+  /* 搜索过滤：搜攻略与忍者 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('siteSearch');
+  function runSearch(q){
+    q = (q || '').trim().toLowerCase();
+    if(!q){
+      showToast('请输入忍者或攻略关键词');
+      return;
+    }
+    var matchedGuides = 0;
+    articles.forEach(function(a){
+      var text = a.textContent.toLowerCase();
+      var hit = text.indexOf(q) > -1;
+      a.style.display = hit ? '' : 'none';
+      if(hit) matchedGuides++;
+    });
+    var tabs = document.querySelectorAll('.chip');
+    tabs.forEach(function(c){ c.classList.remove('active'); });
+    var allChip = document.querySelector('.chip[data-filter="all"]');
+    if(allChip) allChip.classList.add('active');
+
+    var matchedChars = 0;
+    document.querySelectorAll('#charGrid .card').forEach(function(card){
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var hit = text.indexOf(q) > -1;
+      card.style.display = hit ? '' : 'none';
+      if(hit) matchedChars++;
+    });
+
+    if(matchedGuides > 0 || matchedChars > 0){
+      showToast('找到 ' + (matchedGuides + matchedChars) + ' 条相关内容');
+      document.getElementById('guides').scrollIntoView({behavior:'smooth'});
+    }else{
+      articles.forEach(function(a){ a.style.display = ''; });
+      document.querySelectorAll('#charGrid .card').forEach(function(c){ c.style.display = ''; });
+      showToast('没有匹配“' + q + '”的内容，已恢复全部显示');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      articles.forEach(function(a){ a.style.display = ''; });
+      document.querySelectorAll('#charGrid .card').forEach(function(c){ c.style.display = ''; });
+      var tip = document.getElementById('emptyTip');
+      if(tip) tip.remove();
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqList .faq').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
